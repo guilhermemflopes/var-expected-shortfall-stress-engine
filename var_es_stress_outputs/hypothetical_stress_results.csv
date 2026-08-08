@@ -1,0 +1,6 @@
+Scenario,Portfolio P&L %,Portfolio P&L USD,Worst contributor,Largest adverse sleeve share
+Liquidity crisis,-0.1595,-1595000,SPY,0.4388714734
+Inflation and yield shock,-0.1215,-1215000,SPY,0.376344086
+Equity crash / flight to quality,-0.1185,-1185000,SPY,0.593220339
+Growth scare / deflation,-0.036,-360000,SPY,0.5384615385
+Risk-on growth surprise,0.043,430000,TLT,

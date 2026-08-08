@@ -1,0 +1,6 @@
+Ticker,Raw observations,Raw missing rate,First observation,Last observation,Asset,Asset Class,Original Weight,Weight,Status,Mode
+SPY,4930,0,2007-01-03,2026-08-07,U.S. Large-Cap Equity,Equity,0.35,0.35,Included,LIVE PUBLIC DATA
+TLT,4930,0,2007-01-03,2026-08-07,Long U.S. Treasuries,Rates,0.25,0.25,Included,LIVE PUBLIC DATA
+GLD,4930,0,2007-01-03,2026-08-07,Gold,Commodity,0.15,0.15,Included,LIVE PUBLIC DATA
+EEM,4930,0,2007-01-03,2026-08-07,Emerging-Market Equity,Equity,0.15,0.15,Included,LIVE PUBLIC DATA
+HYG,4863,0.01359026369,2007-04-11,2026-08-07,High-Yield Credit,Credit,0.1,0.1,Included,LIVE PUBLIC DATA

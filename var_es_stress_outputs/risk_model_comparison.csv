@@ -1,0 +1,22 @@
+Model,Confidence,VaR USD,ES USD,Empirical tail observations,Simulation tail scenarios,EVT threshold exceedances,Assumption,VaR % NAV,ES % NAV
+Historical Simulation,0.95,113772.0841,155323.657,50,,,Empirical one-day losses,0.01137720841,0.0155323657
+Gaussian / Ledoit-Wolf,0.95,115793.784,145210.0766,,,,"Normal, zero drift, shrunk covariance",0.0115793784,0.01452100766
+Student-t Portfolio,0.95,109986.7219,158658.059,,,,"Fitted t, df=4.8",0.01099867219,0.0158658059
+EWMA Gaussian,0.95,130062.8378,163104.0459,,,,RiskMetrics lambda=0.94,0.01300628378,0.01631040459
+Filtered Historical Simulation,0.95,131638.6139,188774.7249,47,5001,,EWMA-filtered residual bootstrap,0.01316386139,0.01887747249
+Multivariate-t Monte Carlo,0.95,110378.253,159419.2553,,5001,,"100,000 scenarios, df=4.8",0.0110378253,0.01594192553
+EVT Peaks Over Threshold,0.95,129492.8353,184949.6069,,,94,GPD above 90% threshold,0.01294928353,0.01849496069
+Historical Simulation,0.975,141826.4169,184504.1605,25,,,Empirical one-day losses,0.01418264169,0.01845041605
+Gaussian / Ledoit-Wolf,0.975,137976.8038,164575.7574,,,,"Normal, zero drift, shrunk covariance",0.01379768038,0.01645757574
+Student-t Portfolio,0.975,140677.7683,193884.3705,,,,"Fitted t, df=4.8",0.01406777683,0.01938843705
+EWMA Gaussian,0.975,154979.4302,184856.1237,,,,RiskMetrics lambda=0.94,0.01549794302,0.01848561237
+Filtered Historical Simulation,0.975,170931.4185,230642.4842,24,2501,,EWMA-filtered residual bootstrap,0.01709314185,0.02306424842
+Multivariate-t Monte Carlo,0.975,141273.5247,195180.3041,,2501,,"100,000 scenarios, df=4.8",0.01412735247,0.01951803041
+EVT Peaks Over Threshold,0.975,164270.851,225284.5483,,,94,GPD above 90% threshold,0.0164270851,0.02252845483
+Historical Simulation,0.99,181841.4037,225183.7407,10,,,Empirical one-day losses,0.01818414037,0.02251837407
+Gaussian / Ledoit-Wolf,0.99,163769.3584,187624.7434,,,,"Normal, zero drift, shrunk covariance",0.01637693584,0.01876247434
+Student-t Portfolio,0.99,184860.6794,246167.4299,,,,"Fitted t, df=4.8",0.01848606794,0.02461674299
+EWMA Gaussian,0.99,183950.3536,210745.3936,,,,RiskMetrics lambda=0.94,0.01839503536,0.02107453936
+Filtered Historical Simulation,0.99,216641.98,293591.7096,10,1000,,EWMA-filtered residual bootstrap,0.021664198,0.02935917096
+Multivariate-t Monte Carlo,0.99,183747.9693,248725.4864,,1000,,"100,000 scenarios, df=4.8",0.01837479693,0.02487254864
+EVT Peaks Over Threshold,0.99,215649.6961,284872.8446,,,94,GPD above 90% threshold,0.02156496961,0.02848728446

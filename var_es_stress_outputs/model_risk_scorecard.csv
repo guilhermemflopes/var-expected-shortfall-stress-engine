@@ -1,0 +1,10 @@
+Check,Result,Status
+Data coverage,"4,862 aligned sessions; 5 assets",PASS
+VaR calibration,2/4 models pass Kupiec at 5%,REVIEW
+Exception independence,0/4 models pass at 5%,REVIEW
+Historical ES tail sample,10 observations at 99%,WARNING
+Largest ES contributor,SPY,INFORMATION
+Worst stress loss,-23.27% of NAV,INFORMATION
+Conditional tail correlation,Unconditional Pearson average 0.38 → conditional -0.09,INFORMATION
+Optional macro context,FRED unavailable; loaded 0/4 series,DISCLOSURE
+Public-data limitation,Adjusted daily ETF closes; static linear holdings,DISCLOSURE
